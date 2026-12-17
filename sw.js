@@ -1,5 +1,5 @@
 /* battle-live service worker — bump CACHE on every release */
-const CACHE = 'battle-live-v0.1.5';
+const CACHE = 'battle-live-v0.1.6';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
